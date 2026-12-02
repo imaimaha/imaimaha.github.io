@@ -9,7 +9,7 @@
     { "id": "life", "label": "くらし・記録" }
   ],
   "apps": [
-    { "key": "nazotte10", "id": "6837609128", "name": "なぞって10", "text": "数字をなぞって10を作り、敵を倒すパズルRPG", "icon": "icons/nazotte10.png", "cat": "pick" },
+    { "key": "nazotte10", "id": "6837609128", "name": "なぞってモンスターバトル", "text": "数字をなぞって10を作り、敵を倒すパズルRPG", "icon": "icons/nazotte10.png", "cat": "pick" },
     { "key": "monsterisland", "id": "6839605337", "name": "モンスターアイランド", "text": "たたかった敵を仲間に。2体を吸収させて育てるRPG", "icon": "icons/monsterisland.png", "cat": "pick" },
     { "key": "sujinoheya", "id": "6825416177", "name": "すうじのへや", "text": "へや割りと住人さがしの数字パズル", "icon": "icons/sujinoheya.png", "cat": "puzzle" },
     { "key": "okazutsume", "id": "6823270044", "name": "おかず詰めパズル", "text": "おかずを詰めて列をそろえる", "icon": "icons/okazutsume.png", "cat": "puzzle" },
