@@ -53,7 +53,7 @@ def support_block(d, a):
     if d == 'pokerstudy':
         old = '<p>お金・チップ・賭けは一切ありません。対戦や勝ち負けもなく、点数は「正解率」と「連続正解」だけの問題集です。</p>'
         assert old in body
-        body = body.replace(old, '<p>アプリ内課金や景品はありません。トーナメントやリングゲームも CPU とだけ遊ぶ練習で、使うのは練習の中だけの点数です。</p>')
+        body = body.replace(old, '<p>景品はありません。アプリ内課金は「広告なし」（買い切り）だけです。トーナメントやリングゲームも CPU とだけ遊ぶ練習で、使うのは練習の中だけの点数です。</p>')
     # extra FAQ at the top of the FAQ card (also used for FAQPage JSON-LD)
     minos = a.get('minos', '18')
     price = a.get('ads', ADS)
